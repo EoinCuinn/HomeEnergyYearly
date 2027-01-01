@@ -309,6 +309,7 @@ table.data.compact th,table.data.compact td{padding:7px 8px}
 
 .chart-note{margin-top:8px;font-size:.9rem;color:var(--ink);line-height:1.52;max-width:88ch}
 .chart-note strong{font-weight:650}
+.car-note{margin-top:14px;max-width:82ch}
 </style>
 </head>
 <body>
@@ -316,9 +317,9 @@ table.data.compact th,table.data.compact td{padding:7px 8px}
   <div class="wrap">
     <p class="eyebrow">Household energy report · Sydney</p>
     <h1>What the solar, battery and EV saved</h1>
-    <p class="standfirst">Calendar 2025 and calendar 2026, in dollars as billed. Every figure is calculated from the household’s metered data; figures that are estimated, modelled or approximate say so.</p>
+    <p class="standfirst">Calendar 2025 and calendar 2026, in dollars as billed. Every figure is calculated from the household’s metered data; figures that are estimated, modelled, assumed or approximate say so.</p>
     <p class="meta">Charges include GST; feed-in credits carry no GST · 24-hour time · Prepared 1 January 2027</p>
-    <p class="labels"><span class="tag">measured</span> a meter or device reading <span class="tag">calculated</span> arithmetic on measured data <span class="tag">part estimated</span> calculated from measured data with some estimated days <span class="tag">estimated</span> from an average <span class="tag">rough estimate</span> an approximation <span class="tag">modelled</span> from a model using 2026 usage at current prices</p>
+    <p class="labels"><span class="tag">measured</span> a meter or device reading <span class="tag">calculated</span> arithmetic on measured data <span class="tag">part estimated</span> calculated from measured data with some estimated days <span class="tag">estimated</span> from an average <span class="tag">rough estimate</span> an approximation <span class="tag">modelled</span> from a model using 2026 usage at current prices <span class="tag">assumption</span> based on an assumed value</p>
     <nav class="toc" aria-label="Contents">
       <a href="#headline">Headline</a>
       <a href="#monthly">Month by month</a>
@@ -365,7 +366,7 @@ table.data.compact th,table.data.compact td{padding:7px 8px}
     </div>
     <div class="car-kept" aria-label="Car saving, kept separate">
       <div class="car-kept-head"><h3>The car, kept separate</h3><span class="tag">part estimated</span></div>
-      <p>Driving on home-charged electricity instead of petrol saved about <strong>$5,986</strong> in 2025 <span class="tag">part estimated</span> and <strong>$6,765</strong> in 2026 at $2.00 a litre (from $5,329 to $7,136 in 2025, and $6,029 to $8,051 in 2026, across $1.80 to $2.35 a litre). The 2025 saving is part estimated: overnight charging on 195 nights is estimated. The 2026 saving is calculated from measured charging. <strong>Not added to the solar and battery totals above.</strong> It covers fuel only — not purchase price, servicing, tyres, insurance or registration.</p>
+      <p>Compared with our previous car, a 2010 3.5L V6 using about 12L/100km, driving on home-charged electricity instead of petrol saved about <strong>$5,986</strong> in 2025 <span class="tag">part estimated</span> and <strong>$6,765</strong> in 2026 at $2.00 a litre (from $5,329 to $7,136 in 2025, and $6,029 to $8,051 in 2026, across $1.80 to $2.35 a litre). The 2025 saving is part estimated: overnight charging on 195 nights is estimated. The 2026 saving is calculated from measured charging. <strong>Not added to the solar and battery totals above.</strong> It covers fuel only — not purchase price, servicing, tyres, insurance or registration.</p>
     </div>
     <div class="crosscheck">
       <p><strong>Cross-check.</strong> Without solar or battery, the same household use would have cost $3,562 in 2025 and $3,823 in 2026 in grid energy charges; the actual energy cost was $1,620 and $739. These exclude the fixed daily supply charge, which is the same either way. Cost without, minus the solar and battery savings, equals the actual energy cost for every month except two days in 2026 where the solar formula is floored at zero (a gap of about $4 in all).</p>
@@ -770,7 +771,7 @@ table.data.compact th,table.data.compact td{padding:7px 8px}
     <header class="section-head">
       <p class="eyebrow">The car</p>
       <h2 id="car-h">Driving on electricity instead of petrol</h2>
-      <p class="lead">Kept separate from the solar and battery totals. Car saving covers fuel only — not the car’s purchase price, servicing, tyres, insurance or registration — and home charging misses any public charging.</p>
+      <p class="lead">Kept separate from the solar and battery totals. The comparison is with our previous car, a 2010 3.5L V6 using about 12L/100km. Car saving covers fuel only — not the car’s purchase price, servicing, tyres, insurance or registration — and home charging misses any public charging.</p>
     </header>
     <div class="table-wrap">
       <table class="data">
@@ -795,6 +796,13 @@ table.data.compact th,table.data.compact td{padding:7px 8px}
         </tbody>
       </table>
     </div>
+
+    <p class="body-copy">For us, that’s about <strong>$130 a week</strong> that used to go on petrol and now goes towards the car.</p>
+    <div class="callout car-note" aria-label="Compared with what?">
+      <h4>Compared with what?</h4>
+      <p>This is a real saving for us, but it is a flattering comparison. Against a modern hybrid at an assumed 5.5L/100km, with petrol at $2.00, the 2026 saving would be about <strong>$2,783</strong> <span class="tag">assumption</span>.</p>
+    </div>
+    <p class="body-copy">This works for us because we drive over 30,000 km a year and nearly all our charging is at home on a cheap overnight rate. Fewer kilometres or more public fast charging would change the answer.</p>
 
     <p class="sub-h">Kilometre check against the household’s figure</p>
     <div class="table-wrap">
@@ -890,7 +898,7 @@ table.data.compact th,table.data.compact td{padding:7px 8px}
       <li><strong>Early 2025 feed-in</strong> (1 January to 5 February 2025): 9c for an average of the first 14 kWh a day over the billing period, 5c after that. The 36-day period averaged 20.23 kWh a day; the credit is $56.57, a blended 7.7682c a kWh, applied to each day in that period. The real bill dates are not in the data.</li>
       <li><strong>Estimated battery days.</strong> <span class="tag">estimated</span> 14 days — 17 to 27 October 2026 and 22 to 24 November 2026 — are the average of the 14 nearest good days for charge and discharge. Every other battery day is measured.</li>
       <li><strong>Estimated car nights.</strong> <span class="tag">estimated</span> 195 nights before 29 October 2025 are estimated as overnight import minus base where that was above 5 kWh. Daytime charging before 28 October 2025 is not measured and not estimated. The rule counts two winter house-load nights and misses two short charges; the net effect is about 3 kWh, roughly 15 km.</li>
-      <li><strong>Car.</strong> Kilometres = car kWh × 0.90 charging efficiency × 5.1 km/kWh (headline) or 4.2 km/kWh (cautious). Petrol use is 12 L/100 km; prices are $1.80, $2.00 and $2.35 a litre. The car arrived in February 2025 (first charge on 1 February 2025). Days in use were 644: 1 February 2025 to 31 December 2026 less 15 repair days and 40 days when the car was away. Public charging ($250 household estimate) is excluded. Fuel only: no purchase price, servicing, tyres, insurance or registration. The car is kept separate and never added to the solar and battery total.</li>
+      <li><strong>Car.</strong> Kilometres = car kWh × 0.90 charging efficiency × 5.1 km/kWh (headline) or 4.2 km/kWh (cautious). Petrol use is 12 L/100 km for our previous car, a 2010 3.5L V6; prices are $1.80, $2.00 and $2.35 a litre. The hybrid comparison assumes 5.5 L/100 km at $2.00 a litre. The car arrived in February 2025 (first charge on 1 February 2025). Days in use were 644: 1 February 2025 to 31 December 2026 less 15 repair days and 40 days when the car was away. Public charging ($250 household estimate) is excluded. Fuel only: no purchase price, servicing, tyres, insurance or registration. The car is kept separate and never added to the solar and battery total.</li>
       <li><strong>Payback.</strong> Simple payback, no discounting or inflation. Solar cost $12,337; battery cost $7,921 after rebates and discounts. The April 2023 to December 2024 solar figure is a <span class="tag">rough estimate</span> built from 2025’s monthly savings because there is no production data for that period. Battery Version 2 is scaled from June to December 2026 and has seasonal bias.</li>
       <li><strong>Modelled figures.</strong> The figures labelled <span class="tag">modelled</span> in “What I got wrong” come from a model using 2026 usage at current prices, not from meter readings.</li>
       <li><strong>Rounding.</strong> Dollars are rounded to the nearest dollar on this page, and lines may not add exactly because of that. Dates use 24-hour time.</li>
